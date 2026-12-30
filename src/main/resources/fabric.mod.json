@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "hitring",
+  "version": "1.0.0",
+  "name": "HitRing",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.hitring.HitRing"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
